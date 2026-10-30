@@ -1,0 +1,58 @@
+{
+  "categorias": [
+    {
+      "nombre": "Electrónica",
+      "descripcion": "Dispositivos electrónicos y accesorios"
+    },
+    {
+      "nombre": "Alimentos",
+      "descripcion": "Productos de consumo alimenticio"
+    },
+    {
+      "nombre": "Oficina",
+      "descripcion": "Artículos y útiles de oficina"
+    },
+    {
+      "nombre": "Limpieza",
+      "descripcion": "Productos para limpieza del hogar y empresa"
+    },
+    {
+      "nombre": "Ferretería",
+      "descripcion": "Herramientas y materiales de construcción"
+    }
+  ],
+  "productos": [
+    { "nombre": "Laptop Lenovo", "descripcion": "Core i5 8GB RAM", "precio": 2500000, "stock_min": 2, "categoria_id": 1 },
+    { "nombre": "Mouse Inalámbrico", "descripcion": "Mouse óptico USB", "precio": 50000, "stock_min": 5, "categoria_id": 1 },
+    { "nombre": "Teclado Mecánico", "descripcion": "RGB profesional", "precio": 180000, "stock_min": 3, "categoria_id": 1 },
+    { "nombre": "Arroz 1kg", "descripcion": "Arroz premium", "precio": 4500, "stock_min": 10, "categoria_id": 2 },
+    { "nombre": "Aceite 1L", "descripcion": "Aceite vegetal", "precio": 12000, "stock_min": 8, "categoria_id": 2 },
+    { "nombre": "Leche Entera", "descripcion": "Leche pasteurizada", "precio": 3500, "stock_min": 10, "categoria_id": 2 },
+    { "nombre": "Cuaderno Profesional", "descripcion": "100 hojas", "precio": 8000, "stock_min": 15, "categoria_id": 3 },
+    { "nombre": "Bolígrafo Azul", "descripcion": "Tinta permanente", "precio": 1500, "stock_min": 20, "categoria_id": 3 },
+    { "nombre": "Resma Carta", "descripcion": "500 hojas", "precio": 28000, "stock_min": 10, "categoria_id": 3 },
+    { "nombre": "Cloro 1L", "descripcion": "Desinfectante", "precio": 4000, "stock_min": 8, "categoria_id": 4 },
+    { "nombre": "Detergente 500g", "descripcion": "Lavado potente", "precio": 7500, "stock_min": 5, "categoria_id": 4 },
+    { "nombre": "Esponja Multiuso", "descripcion": "Para cocina", "precio": 2000, "stock_min": 15, "categoria_id": 4 },
+    { "nombre": "Martillo", "descripcion": "Mango de madera", "precio": 25000, "stock_min": 5, "categoria_id": 5 },
+    { "nombre": "Destornillador", "descripcion": "Punta estrella", "precio": 12000, "stock_min": 5, "categoria_id": 5 },
+    { "nombre": "Taladro Eléctrico", "descripcion": "650W industrial", "precio": 320000, "stock_min": 3, "categoria_id": 5 }
+  ],
+  "entradas": [
+    { "entra_producto_id": 1, "entra_factura": "FAC-001", "entra_cantidad": 10, "entra_stand": "A1", "entra_ubicacion": "Bodega Principal" },
+    { "entra_producto_id": 2, "entra_factura": "FAC-002", "entra_cantidad": 25, "entra_stand": "A2", "entra_ubicacion": "Bodega Principal" },
+    { "entra_producto_id": 3, "entra_factura": "FAC-003", "entra_cantidad": 15, "entra_stand": "A3", "entra_ubicacion": "Bodega Principal" },
+    { "entra_producto_id": 4, "entra_factura": "FAC-004", "entra_cantidad": 50, "entra_stand": "B1", "entra_ubicacion": "Bodega Alimentos" },
+    { "entra_producto_id": 5, "entra_factura": "FAC-005", "entra_cantidad": 30, "entra_stand": "B2", "entra_ubicacion": "Bodega Alimentos" },
+    { "entra_producto_id": 6, "entra_factura": "FAC-006", "entra_cantidad": 40, "entra_stand": "B3", "entra_ubicacion": "Bodega Alimentos" },
+    { "entra_producto_id": 7, "entra_factura": "FAC-007", "entra_cantidad": 60, "entra_stand": "C1", "entra_ubicacion": "Bodega Oficina" },
+    { "entra_producto_id": 8, "entra_factura": "FAC-008", "entra_cantidad": 100, "entra_stand": "C2", "entra_ubicacion": "Bodega Oficina" },
+    { "entra_producto_id": 9, "entra_factura": "FAC-009", "entra_cantidad": 45, "entra_stand": "C3", "entra_ubicacion": "Bodega Oficina" },
+    { "entra_producto_id": 10, "entra_factura": "FAC-010", "entra_cantidad": 35, "entra_stand": "D1", "entra_ubicacion": "Bodega Limpieza" },
+    { "entra_producto_id": 11, "entra_factura": "FAC-011", "entra_cantidad": 28, "entra_stand": "D2", "entra_ubicacion": "Bodega Limpieza" },
+    { "entra_producto_id": 12, "entra_factura": "FAC-012", "entra_cantidad": 70, "entra_stand": "D3", "entra_ubicacion": "Bodega Limpieza" },
+    { "entra_producto_id": 13, "entra_factura": "FAC-013", "entra_cantidad": 20, "entra_stand": "E1", "entra_ubicacion": "Bodega Ferretería" },
+    { "entra_producto_id": 14, "entra_factura": "FAC-014", "entra_cantidad": 22, "entra_stand": "E2", "entra_ubicacion": "Bodega Ferretería" },
+    { "entra_producto_id": 15, "entra_factura": "FAC-015", "entra_cantidad": 12, "entra_stand": "E3", "entra_ubicacion": "Bodega Ferretería" }
+  ]
+}

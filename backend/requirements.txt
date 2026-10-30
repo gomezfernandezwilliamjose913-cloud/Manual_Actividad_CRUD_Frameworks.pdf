@@ -1,0 +1,6 @@
+flask
+flask-sqlalchemy
+pymysql
+flasgger
+flask-cors
+SQLAlchemy
