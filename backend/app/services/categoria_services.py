@@ -13,10 +13,14 @@ def categoria_detail(categoria_id):
 
 def categoria_add():
     data = request.get_json()
+
     if not data:
         abort(400, description="No se recibió información en formato JSON")
-    if "nombre" not in data:
+
+    if "nombre" not in data or not str(data["nombre"]).strip():
         abort(400, description="El campo nombre es obligatorio")
+    if "descripcion" not in data or not str(data["descripcion"]).strip():
+        abort(400, description="El campo descripcion es obligatorio")
     
     nueva_categoria = Categoria(
         categoria_nombre=data["nombre"],

@@ -16,13 +16,15 @@ def product_add():
     if not data:
         abort(400, description="No se recibió información en formato JSON")
     
-    required_fields = ["nombre", "precio", "categoria_id"]
+    required_fields = ["nombre", "precio", "stock_min", "categoria_id"]
     for field in required_fields:
         if field not in data:
             abort(400, description=f"Falta el campo obligatorio: {field}")
             
     if not isinstance(data["precio"], (int, float)) or data["precio"] <= 0:
         return jsonify({"mensaje": "El precio debe ser un número mayor a cero"}), 422
+    if not isinstance(data["stock_min"], int) or data["stock_min"] < 0:
+        abort(422, description="El stock mínimo debe ser un entero mayor o igual a cero")
         
     categoria = db.session.get(Categoria, data["categoria_id"])
     if not categoria:

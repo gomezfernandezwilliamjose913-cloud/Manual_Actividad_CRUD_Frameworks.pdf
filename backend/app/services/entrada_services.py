@@ -16,10 +16,19 @@ def entrada_add():
     if not data:
         abort(400, description="No se recibió información en formato JSON")
         
-    required_fields = ["entra_producto_id", "entra_cantidad"]
+    required_fields = [
+        "entra_producto_id",
+        "entra_cantidad",
+        "entra_factura",
+        "entra_stand",
+        "entra_ubicacion"
+    ]
     for field in required_fields:
         if field not in data:
             abort(400, description=f"Falta el campo obligatorio: {field}")
+
+    if not isinstance(data["entra_cantidad"], int) or data["entra_cantidad"] <= 0:
+        abort(422, description="La cantidad debe ser un entero mayor a cero")
             
     producto = db.session.get(Producto, data["entra_producto_id"])
     if not producto:
